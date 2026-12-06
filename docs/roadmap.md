@@ -11,6 +11,7 @@ This is an ideas backlog for future versions of Journey Atlas, **not a commitmen
 | **Journey statistics dashboard** | Summarise total journeys, mileage, energy and travel patterns | Keep calculations transparent and useful on small datasets |
 | **Charging-stop summaries** | Review stops marked as charging and optionally add charging notes | Charging points added manually are not necessarily charging sessions recorded by the vehicle |
 | **More export formats** | Support CSV variations from other MyŠkoda versions or vehicles | Needs redacted examples and schema validation |
+| **Other connected-car platforms** | Extend Journey Atlas to vehicles from other manufacturers, including non-electric vehicles | Requires suitable journey exports, redacted sample data and manufacturer-specific import adapters; preserve the local-first privacy model |
 | **Improved incomplete-data review** | Make it easier to find, filter and correct records requiring attention | Preserve the original imported data and make changes reversible |
 | **Map and route usability** | Easier shaping-point placement, editing and route comparisons | Keep the interface approachable and mobile-friendly |
 | **Portable sharing** | Export a privacy-conscious map or summary image | Never expose precise home or work locations by default |

@@ -74,6 +74,8 @@ MyŠkoda provides the journey statistics that Journey Atlas builds upon. You may
 
 If a journey you expected is absent, compare the CSV with the journey history in MyŠkoda before importing another export.
 
+If recent journeys are visible in MyŠkoda but missing from the default CSV export, try explicitly selecting a date range. During testing, this successfully retrieved journeys omitted from the default export. You can import overlapping date ranges: exact duplicates are skipped and possible revisions are presented for review.
+
 The **Needs review** filter and **Incomplete data** indicators help you find affected records. Correcting an endpoint or adding shaping points doesn't modify the original MyŠkoda source record; your changes are kept separately in the atlas.
 
 These behaviours were observed with data from a **2026 Škoda Enyaq running vehicle software 6.0.1**, alongside **MyŠkoda for iOS** (version **8.18.0** was shown in the App Store during testing; the exact installed version was not independently verified). Other models and software versions may export different information.
